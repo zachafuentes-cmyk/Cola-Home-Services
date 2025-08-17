@@ -1,0 +1,403 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Cola Home Services – Soft Wash • Gutters • Roofs</title>
+  <meta name="description" content="Soft washing, gutter cleaning, and roof cleaning in the Midlands, SC. Licensed & insured. Get a free quote today." />
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--brand:#111827}
+    html{scroll-behavior:smooth}
+    body{font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Cantarell,Noto Sans,'Helvetica Neue',Arial,"Apple Color Emoji","Segoe UI Emoji"}
+    .shadow-soft{box-shadow:0 10px 20px rgba(0,0,0,.06),0 2px 6px rgba(0,0,0,.05)}
+    .modal-enter{opacity:0;transform:scale(.98)}
+    .modal-enter-active{opacity:1;transform:scale(1);transition:.15s ease}
+  </style>
+</head>
+<body class="bg-gray-50 text-gray-900">
+  <!-- Header -->
+  <header class="sticky top-0 z-40 bg-white/80 backdrop-blur border-b border-gray-200">
+    <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-2">
+        <div class="w-9 h-9 rounded-xl bg-gray-900 text-white grid place-items-center font-semibold">CH</div>
+        <div class="leading-tight">
+          <p class="font-semibold">Cola Home Services</p>
+          <p class="text-xs text-gray-500">Soft Wash • Gutters • Roofs</p>
+        </div>
+      </a>
+      <nav class="hidden md:flex items-center gap-6 text-sm">
+        <a href="#work" class="hover:text-gray-700">Our Work</a>
+        <a href="#services" class="hover:text-gray-700">Services</a>
+        <a href="#process" class="hover:text-gray-700">Process</a>
+        <a href="#reviews" class="hover:text-gray-700">Reviews</a>
+        <a href="#faq" class="hover:text-gray-700">FAQ</a>
+        <a href="#quote" class="hover:text-gray-700">Get a Quote</a>
+      </nav>
+      <div class="flex items-center gap-3">
+        <a href="tel:+18035550123" class="hidden sm:inline text-sm">(803) 555-0123</a>
+        <button data-open-modal class="px-4 py-2 rounded-2xl bg-gray-900 text-white text-sm shadow hover:shadow-md">Free Quote</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="bg-gradient-to-b from-white to-gray-50">
+    <div class="max-w-6xl mx-auto px-4 py-16 grid md:grid-cols-2 gap-10 items-center">
+      <div>
+        <h1 class="text-3xl md:text-5xl font-extrabold leading-tight">Safe, spotless exteriors—without the damage.</h1>
+        <p class="mt-4 text-gray-600 text-lg">We specialize in soft washing, gutter cleaning, and roof cleaning across the Midlands. Licensed, insured, and results you can see.</p>
+        <div class="mt-6 flex flex-wrap gap-3">
+          <button data-open-modal class="px-5 py-3 rounded-2xl bg-gray-900 text-white shadow hover:shadow-md">Get My Free Quote</button>
+          <a href="#work" class="px-5 py-3 rounded-2xl border border-gray-300 hover:border-gray-400">See Our Work</a>
+        </div>
+        <div class="mt-6 flex items-center gap-4 text-sm text-gray-600">
+          <div class="flex items-center gap-1">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 13l4 4L19 7"/></svg>
+            <span>Fully insured</span>
+          </div>
+          <div class="flex items-center gap-1">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/></svg>
+            <span>Eco-friendly detergents</span>
+          </div>
+          <div class="flex items-center gap-1">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 8v8M8 12h8"/></svg>
+            <span>Before/after photos</span>
+          </div>
+        </div>
+      </div>
+      <div class="relative">
+        <div class="aspect-[4/3] rounded-3xl overflow-hidden shadow-lg">
+          <img src="https://images.unsplash.com/photo-1512914890250-5346738f9a02?q=80&w=1600&auto=format&fit=crop" alt="Crew soft-washing a home exterior" class="w-full h-full object-cover"/>
+        </div>
+        <div class="absolute -bottom-6 -right-6 w-40 h-40 rounded-3xl bg-white shadow grid place-items-center text-center p-4">
+          <p class="text-3xl font-extrabold">4.9★</p>
+          <p class="text-xs text-gray-500">Average rating</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Badges -->
+  <section class="py-6 border-y border-gray-200 bg-white">
+    <div class="max-w-6xl mx-auto px-4 flex flex-wrap items-center justify-center gap-6 text-xs text-gray-500">
+      <span>Licensed & Insured</span>
+      <span>Midlands, SC</span>
+      <span>Residential & Light Commercial</span>
+      <span>Free Estimates</span>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services" class="max-w-6xl mx-auto px-4 py-16">
+    <div class="text-center max-w-2xl mx-auto">
+      <h2 class="text-2xl md:text-4xl font-extrabold">What we clean</h2>
+      <p class="mt-3 text-gray-600">Three core services that keep your home protected and looking new.</p>
+    </div>
+    <div class="mt-10 grid md:grid-cols-3 gap-6">
+      <!-- Soft Washing -->
+      <div class="rounded-3xl border border-gray-200 bg-white p-6 shadow-sm hover:shadow-md transition">
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-xl bg-gray-900 text-white grid place-items-center">
+            <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 12h18"/><path d="M4 8h16"/><path d="M6 4h12"/><path d="M6 16h12"/><path d="M4 20h16"/></svg>
+          </div>
+          <h3 class="font-semibold text-lg">Soft Washing</h3>
+        </div>
+        <p class="mt-3 text-sm text-gray-600">Low-pressure, detergent-based cleaning that safely restores siding, stucco, and painted surfaces without damage.</p>
+        <ul class="mt-4 space-y-2 text-sm text-gray-700 list-disc pl-5">
+          <li>Kills algae & mildew at the root</li>
+          <li>Protects paint & siding</li>
+          <li>Longer-lasting results</li>
+        </ul>
+      </div>
+      <!-- Gutter Cleaning -->
+      <div class="rounded-3xl border border-gray-200 bg-white p-6 shadow-sm hover:shadow-md transition">
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-xl bg-gray-900 text-white grid place-items-center">
+            <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 6h16v4H4z"/><path d="M6 10v8a2 2 0 0 0 2 2h8"/></svg>
+          </div>
+          <h3 class="font-semibold text-lg">Gutter Cleaning</h3>
+        </div>
+        <p class="mt-3 text-sm text-gray-600">Full-service gutter clean-outs with downspout flush, minor re-seating, and a before/after photo report.</p>
+        <ul class="mt-4 space-y-2 text-sm text-gray-700 list-disc pl-5">
+          <li>Downspout flush included</li>
+          <li>Minor repairs & reseal</li>
+          <li>Debris removal</li>
+        </ul>
+      </div>
+      <!-- Roof Cleaning -->
+      <div class="rounded-3xl border border-gray-200 bg-white p-6 shadow-sm hover:shadow-md transition">
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-xl bg-gray-900 text-white grid place-items-center">
+            <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 12L12 3l9 9"/><path d="M5 10v10h14V10"/></svg>
+          </div>
+          <h3 class="font-semibold text-lg">Roof Cleaning</h3>
+        </div>
+        <p class="mt-3 text-sm text-gray-600">ARMA-approved soft-wash for asphalt shingles and metal roofs to remove black streaks and lichen.</p>
+        <ul class="mt-4 space-y-2 text-sm text-gray-700 list-disc pl-5">
+          <li>No high pressure on shingles</li>
+          <li>Extends roof life</li>
+          <li>Instant curb appeal</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Work Gallery -->
+  <section id="work" class="bg-white py-16 border-t border-gray-200">
+    <div class="max-w-6xl mx-auto px-4">
+      <div class="flex items-end justify-between flex-wrap gap-4">
+        <div>
+          <h2 class="text-2xl md:text-4xl font-extrabold">Proof of work</h2>
+          <p class="mt-2 text-gray-600">Swipe the gallery to see real before & afters from recent jobs.</p>
+        </div>
+        <button data-open-modal class="px-4 py-2 rounded-2xl bg-gray-900 text-white text-sm">Get a Quote</button>
+      </div>
+      <div class="mt-8 grid grid-cols-2 md:grid-cols-4 gap-3">
+        <figure class="relative group rounded-2xl overflow-hidden shadow">
+          <img src="https://images.unsplash.com/photo-1523419409543-9d42c5f9b2df?q=80&w=1200&auto=format&fit=crop" alt="House siding before cleaning" class="w-full h-40 md:h-48 object-cover group-hover:scale-105 transition"/>
+        </figure>
+        <figure class="relative group rounded-2xl overflow-hidden shadow">
+          <img src="https://images.unsplash.com/photo-1512914890250-5346738f9a02?q=80&w=1200&auto=format&fit=crop" alt="Driveway pressure wash in progress" class="w-full h-40 md:h-48 object-cover group-hover:scale-105 transition"/>
+        </figure>
+        <figure class="relative group rounded-2xl overflow-hidden shadow">
+          <img src="https://images.unsplash.com/photo-1519710884005-964d76b743b3?q=80&w=1200&auto=format&fit=crop" alt="Roof cleaning close-up" class="w-full h-40 md:h-48 object-cover group-hover:scale-105 transition"/>
+        </figure>
+        <figure class="relative group rounded-2xl overflow-hidden shadow">
+          <img src="https://images.unsplash.com/photo-1444418776041-9c7e33cc5a9c?q=80&w=1200&auto=format&fit=crop" alt="Gutter cleaning setup" class="w-full h-40 md:h-48 object-cover group-hover:scale-105 transition"/>
+        </figure>
+        <figure class="relative group rounded-2xl overflow-hidden shadow">
+          <img src="https://images.unsplash.com/photo-1597006268034-6c2f5f4a7bc8?q=80&w=1200&auto=format&fit=crop" alt="Walkway after soft wash" class="w-full h-40 md:h-48 object-cover group-hover:scale-105 transition"/>
+        </figure>
+        <figure class="relative group rounded-2xl overflow-hidden shadow">
+          <img src="https://images.unsplash.com/photo-1481018085669-2bc6e4f00eed?q=80&w=1200&auto=format&fit=crop" alt="Before/after siding" class="w-full h-40 md:h-48 object-cover group-hover:scale-105 transition"/>
+        </figure>
+        <figure class="relative group rounded-2xl overflow-hidden shadow">
+          <img src="https://images.unsplash.com/photo-1460317442991-0ec209397118?q=80&w=1200&auto=format&fit=crop" alt="Cleaned patio" class="w-full h-40 md:h-48 object-cover group-hover:scale-105 transition"/>
+        </figure>
+        <figure class="relative group rounded-2xl overflow-hidden shadow">
+          <img src="https://images.unsplash.com/photo-1582661701639-5e7114b20d2d?q=80&w=1200&auto=format&fit=crop" alt="Roof line after cleaning" class="w-full h-40 md:h-48 object-cover group-hover:scale-105 transition"/>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- Process -->
+  <section id="process" class="max-w-6xl mx-auto px-4 py-16">
+    <div class="text-center max-w-2xl mx-auto">
+      <h2 class="text-2xl md:text-4xl font-extrabold">How it works</h2>
+      <p class="mt-3 text-gray-600">Simple, transparent, and fast.</p>
+    </div>
+    <ol class="mt-10 grid md:grid-cols-4 gap-6">
+      <li class="rounded-3xl border border-gray-200 bg-white p-6 shadow-sm">
+        <div class="w-8 h-8 rounded-full bg-gray-900 text-white grid place-items-center font-semibold">1</div>
+        <p class="mt-3 font-medium">Request a quote</p>
+      </li>
+      <li class="rounded-3xl border border-gray-200 bg-white p-6 shadow-sm">
+        <div class="w-8 h-8 rounded-full bg-gray-900 text-white grid place-items-center font-semibold">2</div>
+        <p class="mt-3 font-medium">Get a firm price (often from photos)</p>
+      </li>
+      <li class="rounded-3xl border border-gray-200 bg-white p-6 shadow-sm">
+        <div class="w-8 h-8 rounded-full bg-gray-900 text-white grid place-items-center font-semibold">3</div>
+        <p class="mt-3 font-medium">We clean — safely</p>
+      </li>
+      <li class="rounded-3xl border border-gray-200 bg-white p-6 shadow-sm">
+        <div class="w-8 h-8 rounded-full bg-gray-900 text-white grid place-items-center font-semibold">4</div>
+        <p class="mt-3 font-medium">You get before/after photos</p>
+      </li>
+    </ol>
+  </section>
+
+  <!-- Reviews -->
+  <section id="reviews" class="bg-white py-16 border-t border-gray-200">
+    <div class="max-w-6xl mx-auto px-4">
+      <div class="text-center max-w-2xl mx-auto">
+        <h2 class="text-2xl md:text-4xl font-extrabold">What neighbors say</h2>
+        <p class="mt-3 text-gray-600">Real feedback from homeowners across the Midlands.</p>
+      </div>
+      <div class="mt-10 grid md:grid-cols-3 gap-6">
+        <blockquote class="rounded-3xl border border-gray-200 bg-gray-50 p-6">
+          <p class="font-semibold">“Night and day difference on our roof.”</p>
+          <p class="mt-2 text-gray-700 text-sm">They explained the soft-wash process and were done in two hours. No mess, no damage.</p>
+          <p class="mt-2 text-xs text-gray-500">— Jordan P.</p>
+        </blockquote>
+        <blockquote class="rounded-3xl border border-gray-200 bg-gray-50 p-6">
+          <p class="font-semibold">“No more overflowing gutters.”</p>
+          <p class="mt-2 text-gray-700 text-sm">They flushed the downspouts and sent before/after pics the same day.</p>
+          <p class="mt-2 text-xs text-gray-500">— Alyssa K.</p>
+        </blockquote>
+        <blockquote class="rounded-3xl border border-gray-200 bg-gray-50 p-6">
+          <p class="font-semibold">“House looks freshly painted.”</p>
+          <p class="mt-2 text-gray-700 text-sm">Algae is gone and the siding is bright again. Highly recommend!</p>
+          <p class="mt-2 text-xs text-gray-500">— Marcus A.</p>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- Service Area -->
+  <section class="max-w-6xl mx-auto px-4 py-16">
+    <div class="rounded-3xl border border-gray-200 bg-white p-8">
+      <h2 class="text-xl md:text-2xl font-extrabold">Service area</h2>
+      <p class="mt-2 text-gray-600">Columbia • Forest Acres • Lexington • Irmo • Cayce • West Columbia • Blythewood</p>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="quote" class="bg-gray-900 text-white">
+    <div class="max-w-6xl mx-auto px-4 py-16 grid md:grid-cols-2 gap-10 items-center">
+      <div>
+        <h2 class="text-2xl md:text-4xl font-extrabold">Ready for a same-week quote?</h2>
+        <p class="mt-3 text-gray-300">Send a few photos and your address—we’ll reply with a firm price and schedule options.</p>
+        <div class="mt-6 flex flex-wrap gap-3">
+          <button data-open-modal class="px-5 py-3 rounded-2xl bg-white text-gray-900">Start My Quote</button>
+          <a href="sms:+18035550123?body=Hi%20Cola%20Home%20Services%2C%20I%27d%20like%20a%20quote" class="px-5 py-3 rounded-2xl border border-white/30">Text Us</a>
+        </div>
+      </div>
+      <div class="rounded-3xl bg-white/5 p-6">
+        <ul class="space-y-3 text-sm">
+          <li class="flex items-start gap-2"><span>•</span> Include your address and a few photos of the areas to be cleaned.</li>
+          <li class="flex items-start gap-2"><span>•</span> We’ll confirm price and send a calendar link.</li>
+          <li class="flex items-start gap-2"><span>•</span> Payment due after you review the results.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-black text-white">
+    <div class="max-w-6xl mx-auto px-4 py-10 grid md:grid-cols-4 gap-8 text-sm">
+      <div>
+        <p class="font-semibold">Cola Home Services</p>
+        <p class="text-gray-400 mt-2">Soft Wash • Gutters • Roofs</p>
+      </div>
+      <div>
+        <p class="font-semibold">Contact</p>
+        <ul class="mt-2 text-gray-300 space-y-1">
+          <li><a href="tel:+18035550123">(803) 555-0123</a></li>
+          <li><a href="mailto:hello@colahomeservices.com">hello@colahomeservices.com</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="font-semibold">Company</p>
+        <ul class="mt-2 text-gray-300 space-y-1">
+          <li><a href="#services">Services</a></li>
+          <li><a href="#work">Our Work</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="font-semibold">Get a Quote</p>
+        <p class="mt-2 text-gray-300">Send photos for fastest pricing.</p>
+        <button data-open-modal class="mt-3 px-4 py-2 rounded-2xl bg-white text-gray-900">Start</button>
+      </div>
+    </div>
+    <div class="border-t border-white/10">
+      <div class="max-w-6xl mx-auto px-4 py-4 text-xs text-gray-400">© <span id="year"></span> Cola Home Services. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <!-- Quote Modal -->
+  <div id="quoteModal" class="hidden fixed inset-0 bg-black/50 backdrop-blur-sm z-50 items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="w-full max-w-xl rounded-3xl bg-white p-6 shadow-xl modal-enter">
+      <div class="flex items-center justify-between">
+        <h3 id="modalTitle" class="text-xl font-bold">Get a Free Quote</h3>
+        <button data-close-modal aria-label="Close" class="p-2 rounded-full hover:bg-gray-100">✕</button>
+      </div>
+      <form id="quoteForm" class="mt-4 grid grid-cols-1 gap-4">
+        <div class="grid md:grid-cols-2 gap-4">
+          <div>
+            <label class="text-sm text-gray-600" for="name">Name</label>
+            <input id="name" required class="mt-1 w-full rounded-xl border border-gray-300 px-3 py-2" placeholder="Jane Doe"/>
+          </div>
+          <div>
+            <label class="text-sm text-gray-600" for="phone">Phone</label>
+            <input id="phone" required class="mt-1 w-full rounded-xl border border-gray-300 px-3 py-2" placeholder="(803) 555-0123"/>
+          </div>
+        </div>
+        <div>
+          <label class="text-sm text-gray-600" for="email">Email</label>
+          <input id="email" type="email" class="mt-1 w-full rounded-xl border border-gray-300 px-3 py-2" placeholder="you@example.com"/>
+        </div>
+        <div class="grid md:grid-cols-2 gap-4">
+          <div>
+            <label class="text-sm text-gray-600" for="service">Service</label>
+            <select id="service" class="mt-1 w-full rounded-xl border border-gray-300 px-3 py-2">
+              <option>Soft Washing</option>
+              <option>Gutter Cleaning</option>
+              <option>Roof Cleaning</option>
+            </select>
+          </div>
+          <div>
+            <label class="text-sm text-gray-600" for="address">Address</label>
+            <input id="address" class="mt-1 w-full rounded-xl border border-gray-300 px-3 py-2" placeholder="123 Main St, Columbia"/>
+          </div>
+        </div>
+        <div>
+          <label class="text-sm text-gray-600" for="message">Message</label>
+          <textarea id="message" class="mt-1 w-full rounded-xl border border-gray-300 px-3 py-2" rows="3" placeholder="Timing, special notes, etc."></textarea>
+        </div>
+        <button type="submit" class="mt-2 px-5 py-3 rounded-2xl bg-gray-900 text-white">Request Quote</button>
+        <p class="text-xs text-gray-500">By submitting, you agree to be contacted about your quote. We never share your info.</p>
+        <p id="formSuccess" class="hidden text-green-700 font-medium">Thanks! We'll reach out shortly with pricing.</p>
+      </form>
+      <p class="text-xs text-gray-500 mt-4">To connect this form, post the data to Formspree, Airtable, Zapier, or your own API.</p>
+    </div>
+  </div>
+
+  <!-- Minimal JS for modal + form demo -->
+  <script>
+    const modal = document.getElementById('quoteModal');
+    const openButtons = document.querySelectorAll('[data-open-modal]');
+    const closeButton = modal.querySelector('[data-close-modal]');
+    const form = document.getElementById('quoteForm');
+    const success = document.getElementById('formSuccess');
+
+    function openModal(){
+      modal.classList.remove('hidden');
+      requestAnimationFrame(()=>modal.firstElementChild.classList.add('modal-enter-active'));
+    }
+    function closeModal(){
+      modal.classList.add('hidden');
+      modal.firstElementChild.classList.remove('modal-enter-active');
+    }
+
+    openButtons.forEach(btn=>btn.addEventListener('click', openModal));
+    closeButton.addEventListener('click', closeModal);
+    modal.addEventListener('click', (e)=>{ if(e.target === modal) closeModal(); });
+
+    form.addEventListener('submit', (e)=>{
+      e.preventDefault();
+      success.classList.remove('hidden');
+      form.querySelector('button[type="submit"]').disabled = true;
+      form.querySelector('button[type="submit"]').textContent = 'Submitted';
+    });
+
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+
+  <!-- JSON-LD LocalBusiness (basic) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HomeAndConstructionBusiness",
+    "name": "Cola Home Services",
+    "telephone": "+1-803-555-0123",
+    "areaServed": ["Columbia SC","Lexington SC","Irmo SC","Cayce SC"],
+    "url": "https://example.com",
+    "image": "https://images.unsplash.com/photo-1512914890250-5346738f9a02?q=80&w=1600&auto=format&fit=crop",
+    "description": "Soft washing, gutter cleaning, and roof cleaning across the Midlands.",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Columbia",
+      "addressRegion": "SC",
+      "addressCountry": "US"
+    }
+  }
+  </script>
+</body>
+</html>
